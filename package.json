@@ -5,6 +5,13 @@
   "main": "src/config.js",
   "private": true,
   "scripts": {
-    "start": "npx serve ."
+    "start": "npx serve .",
+    "build": "webpack",
+    "cdn:deploy": "make cdn"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^13.0.1",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1"
   }
 }
